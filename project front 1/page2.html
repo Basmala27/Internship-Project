@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <!-- Somehow I got an error, so I comment the title, just uncomment to show -->
+    <!-- <title>Responsive Navbar with Search Box | CodingNepal</title> -->
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://kit.fontawesome.com/a076d05399.js"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>   
+  
+   <link rel="stylesheet" href="style.css">
+   <script src="java.js"></script>
+
+  
+  </head>
+<body>
+<nav>
+      <div class="menu-icon">
+<span class="fas fa-bars"></span></div>
+<div class="logo">
+<img src="https://i0.wp.com/blog.btech.com/wp-content/uploads/2024/11/B.log_Logo__Option-2_Colors3.jpg?w=320&ssl=1"width="120px" height="70px"></div>
+<div class="nav-items">
+
+<li><a href="#">Buying Guides</a></li>
+<li><a href="#">How to</a></li>
+<li><a href="#">Home Ideas</a></li>
+<li><a href="#">B.TechBranches</a></li>
+
+</div>
+<div class="search-icon">
+<span class="fas fa-search"></span></div>
+<div class="cancel-icon">
+<span class="fas fa-times"></span></div>
+<form action="#">
+        <input type="search" class="search-data" placeholder="Search" required>
+        <button type="submit" class="fas fa-search"></button>
+      </form>
+</nav>
+
+<script>
+    const menuBtn = document.querySelector(".menu-icon span");
+    const searchBtn = document.querySelector(".search-icon");
+    const cancelBtn = document.querySelector(".cancel-icon");
+    const items = document.querySelector(".nav-items");
+    const form = document.querySelector("form");
+    menuBtn.onclick = ()=>{
+      items.classList.add("active");
+      menuBtn.classList.add("hide");
+      searchBtn.classList.add("hide");
+      cancelBtn.classList.add("show");
+    }
+    cancelBtn.onclick = ()=>{
+      items.classList.remove("active");
+      menuBtn.classList.remove("hide");
+      searchBtn.classList.remove("hide");
+      cancelBtn.classList.remove("show");
+      form.classList.remove("active");
+      cancelBtn.style.color = "#ff3d00";
+    }
+    searchBtn.onclick = ()=>{
+      form.classList.add("active");
+      searchBtn.classList.add("hide");
+      cancelBtn.classList.add("show");
+    }
+  </script>
+<table>
+<tr>
+<td><h1 class="class1">B.TECH Blog:</h1><h1> Your Ultimate Guide to Smarter Buying Decision </h1><br><h3> Get expert insights, product reviews, and buying tips to make confident decisions. Whether it’s the latest tech or everyday essentials, we’re here to guide you every step of the way.</h3></br></td>
+<td class="class2"><img src="https://i0.wp.com/blog.btech.com/wp-content/uploads/2024/10/pexels-charlotte-may-5824883.jpg?resize=1536%2C1024&ssl=1"width="80%"></td>
+
+</tr>
+</table>
+<h1>Latest Posts</h1>
+<div>
+<table class="class2">
+<tr>
+<td ><button><img src="https://i0.wp.com/blog.btech.com/wp-content/uploads/2025/07/cover_4_11zon.webp?fit=768%2C248&ssl=1"width=95%><br><a href="https://blog.btech.com/best-1-5-hp-air-conditioner/"><h3 class="class1">Best 1.5 HP Air Conditioners in Egypt (2025): Compare Prices and Brands</h3></a></br></button></td>
+<td><img src="https://i0.wp.com/blog.btech.com/wp-content/uploads/2025/06/cover_4_11zon.webp?fit=768%2C45&ssl=1"width=95%><br><a href="https://blog.btech.com/best-energy-efficient-air-conditioner/"><h3 class="class1">Best Energy Efficient Air Conditioner</h3></a></br></button></td>
+
+<td><img src="https://i0.wp.com/blog.btech.com/wp-content/uploads/2025/05/cover_11zon.webp?fit=768%2C245&ssl=1"width=95%><br><a href="https://blog.btech.com/best-mobile-phone-under-10000/"><h3 class="class1">Top Budget Phones Around 10,000 EGP in Egypt – 2025 Guide</h3></a></br></button></td>
+</tr>
+</table>
+</div>
+
+
+
+
+  </body>
+</html>

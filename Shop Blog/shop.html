@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <!-- Somehow I got an error, so I comment the title, just uncomment to show -->
+    <!-- <title>Responsive Navbar with Search Box | CodingNepal</title> -->
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://kit.fontawesome.com/a076d05399.js"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>   
+  
+   <link rel="stylesheet" href="style.css">
+   <script src="java.js"></script>
+
+  
+  </head>
+<body>
+  
+    <nav>
+      <div class="menu-icon">
+<span class="fas fa-bars"></span></div>
+<div class="logo">
+<img src="https://btech.com/media/logo/stores/2/BTECH_new_logo-01.webp"width="90px" height="50px"></div>
+<div class="nav-items">
+<li><a href="#">Categories</a></li>
+<li class="basmala"><a href="#">Daily Deals</a></li>
+<li><a href="#">Sign in</a></li>
+<li><a href="#">Cart</a></li>
+<li><a href="#">help</a></li>
+</div>
+<div class="search-icon">
+<span class="fas fa-search"></span></div>
+<div class="cancel-icon">
+<span class="fas fa-times"></span></div>
+<form action="#">
+        <input type="search" class="search-data" placeholder="Search" required>
+        <button type="submit" class="fas fa-search"></button>
+      </form>
+</nav>
+    
+<script>
+    const menuBtn = document.querySelector(".menu-icon span");
+    const searchBtn = document.querySelector(".search-icon");
+    const cancelBtn = document.querySelector(".cancel-icon");
+    const items = document.querySelector(".nav-items");
+    const form = document.querySelector("form");
+    menuBtn.onclick = ()=>{
+      items.classList.add("active");
+      menuBtn.classList.add("hide");
+      searchBtn.classList.add("hide");
+      cancelBtn.classList.add("show");
+    }
+    cancelBtn.onclick = ()=>{
+      items.classList.remove("active");
+      menuBtn.classList.remove("hide");
+      searchBtn.classList.remove("hide");
+      cancelBtn.classList.remove("show");
+      form.classList.remove("active");
+      cancelBtn.style.color = "#ff3d00";
+    }
+    searchBtn.onclick = ()=>{
+      form.classList.add("active");
+      searchBtn.classList.add("hide");
+      cancelBtn.classList.add("show");
+    }
+  </script>
+  
+<h2 style="text-align:center">Apple</h2>
+
+<div class="card">
+  <img src="https://btech.com/media/catalog/product/cache/22b1bed05f04d71c4a848d770186c3c4/3/3/33e0a4d358e5c63a8dcb916f8da8f0c9b67993301798b37ca9021dcb0187f71b.jpeg" alt="Denim Jeans" style="width:100%">
+  <h1>iphone 16 pro max</h1>
+  <p class="price">69,899EGP</p>
+  <p>Apple iPhone 16 Pro, 256GB, 5G - Black Titanium</p>
+  <p><button>Add to Cart</button></p>
+  </div>
+
+  <table>
+  <tr>
+ <td><h5 class="basmala">Cash on delivery <br>Cash or card</br></h5></td>
+ <td><h5 class="basmala2">Return for free <br>Up to 30 days </br></h5></td>
+  </tr>
+  </table>
+  <h3 class="basmala3">Product Review</h3>
+  <table>
+   <tr>
+  <td class="basmala3"><h4 colspan="2"> About product</h4></td>
+  <td class="basmala3"><p>Brand</p><br>Apple</br></td>
+  <td class="basmala3"><p>Model </p><br>iPhone 16 Pro Max</br></td>
+  <td class="basmala3"><p>Display</p><br>6.9 inch LTPO Super Retina XDR OLED, 120Hz (1320 x 2868) - HDR10, Dolby Vision</br></td>
+</tr>   
+</table>
+
+ <table>
+<tr>
+    <td class="basmala4"><p>RAM</p><br>8GB</br></td>
+  <td class="basmala4"><p>Processor</p><br>Apple A18 Pro (3 nm)</td></br></td>
+  <td class="basmala4"><p>Storage</p><br>256GB</br></td>
+</tr>  
+</table>
+
+  <table>
+  <tr>
+ 
+  <td class="basmala5"><p>Rear Camera</p><br>-48 MP, f/1.8, 24mm (wide), 1/1.28", 1.22µm, dual pixel PDAF, sensor-shift OIS
+
+-12 MP, f/2.8, 120mm (periscope telephoto), 1/3.06", 1.12µm, dual pixel PDAF, 3D sensor‑shift OIS, 5x optical zoom
+
+-48 MP, f/2.2, 13mm (ultrawide), 0.7µm, PDAF
+
+-TOF 3D LiDAR scanner (depth)
+
+-Dual-LED dual-tone flash, HDR (photo/panorama)
+
+-Video 4K@24/25/30/60/100/120fps, 1080p@25/30/60/120/240fps, 10-bit HDR, Dolby Vision HDR (up to 60fps), ProRes, 3D (spatial) video/audio, stereo sound rec.</br></td>
+  <td class="basmala5"><p>front Camera</p><br>12 MP, f/1.9, 23mm (wide), 1/3.6", PDAF, OIS
+
+-SL 3D, (depth/biometrics sensor)
+
+-HDR, Dolby Vision HDR, 3D (spatial) audio, stereo sound rec.
+
+-Video 4K@24/25/30/60fps, 1080p@25/30/60/120fps, gyro-EIS</br></td>
+  <td class="basmala4"><p>Battery Capacity</p><br>4685 mAh - Battery Health +90%</br></td>
+  </tr>  
+</table>
+
+<table>
+<tr>
+
+
+  <td class="basmala4"><p>Number of sim Cards </p><br>Nano-SIM + eSIM</br></td>
+  <td class="basmala4"><p>Connectivity </p><br>Wi-Fi 802.11 a/b/g/n/ac/6, tri-band - Bluetooth 5.3 A2DP, LE - GPS (L1+L5), GLONASS, GALILEO, BDS, QZSS, NavIC - USB Type-C 3.2 Gen 2</br></td>
+   <td class="basmala4"><p>Color</p><br>Desert Titanium</br></td>
+</table>
+</tr>
+
+<table>
+<tr>
+  <td class="basmala4"><p>other features  </p><br>Face ID, accelerometer, gyro, proximity, compass, barometer - Ultra Wideband (UWB) support(gen2 chip)
+
+-25W wireless (MagSafe)</br></td> 
+</tr>
+</table>
+
+ 
+
+</body>
+</html>
+
+  
